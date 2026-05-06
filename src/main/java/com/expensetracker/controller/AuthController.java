@@ -13,7 +13,7 @@ import com.expensetracker.entity.User;
 import com.expensetracker.repository.UserRepository;
 import com.expensetracker.security.JwtUtil;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://jovial-gaufre-e47fae.netlify.app")
 @RestController
 @RequestMapping("/auth")
 public class AuthController {
